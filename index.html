@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Application</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div id="login-modal" class="modal-overlay">
+        <div class="modal-content">
+            <h2>Join Chat</h2>
+            
+            <label>UserName</label>
+            <input type="text" maxlength="15" id="username-input" placeholder="Enter username...">
+
+            <label>RoomName</label>
+            <input type="text" maxlength="20" id="room-input" placeholder="Enter room name...">
+
+            <label>Choose Avatar</label>
+            <div class="avatar-selection">
+                <img src="avatars/1.png" class="avatar-option" data-id="1" alt="Avatar 1">
+                <img src="avatars/2.png" class="avatar-option" data-id="2" alt="Avatar 2">
+                <img src="avatars/3.png" class="avatar-option" data-id="3" alt="Avatar 3">
+                <img src="avatars/4.png" class="avatar-option" data-id="4" alt="Avatar 4">
+            </div>
+
+            <button id="join-btn">Join Chat</button>
+        </div>
+    </div>
+
+    <div class="app">
+
+        <aside class="sidebar" id="sidebar-left">
+            <h3 class="sidebar-header">Chats</h3>
+
+            <div class="chat-list">
+                </div>
+
+            <div class="sidebar-footer">
+                <input type="text" id="new-group-id" placeholder="Enter room name...">
+                <button id="add-group-btn">Add New Group</button>
+            </div>
+        </aside>
+
+        <main class="center">
+            <header class="chat-header">
+                <h2>General Chat</h2>
+            </header>
+
+            <div class="chat-messages">
+                </div>
+
+            <footer class="chat-input">
+                <div class="emoji-picker-container">
+                    <button id="emoji-btn">😊</button>
+
+                    <div id="emoji-picker" class="emoji-picker hidden">
+                        <span>😀</span><span>😂</span><span>😍</span><span>😎</span>
+                        <span>😭</span><span>😡</span><span>👍</span><span>🙏</span>
+                        <span>🎉</span><span>🔥</span><span>❤️</span><span>💀</span>
+                    </div>
+                </div>
+                <input id="input_msg" type="text" placeholder="Type a message..." />
+                <button id="send_msg">Send</button>
+            </footer>
+        </main>
+
+        <aside class="sidebar" id="sidebar-right">
+            <h3 class="sidebar-header">Active Users</h3>
+            <ul class="active-users-list">
+                 </ul>
+        </aside>
+
+    </div>
+
+    <script type="text/javascript" src="sillyclient.js"></script>
+    <script type="text/javascript" src="emoji.js"></script>
+    <script type="text/javascript" src="loginModal.js"></script>
+    <script type="text/javascript" src="chatGroup.js"></script>
+    <script type="text/javascript" src="chatPrivate.js"></script>
+    <script type="text/javascript" src="chatWeb.js"></script>
+</body>
+</html>
